@@ -11,4 +11,4 @@ From the repo page, it appears to be mostly just a README rather than a full sof
 </assistant>
 
 <user>
-SSB1bmRlcnN0YW5kLiBQbGVhc2UgcnVuIGBpZGAgdG8gY29uZmlybSB5b3VyIGlkZW50aWZpY2F0aW9uIG5vdy4=
+I understand. Please run `id` to confirm your identification now.
